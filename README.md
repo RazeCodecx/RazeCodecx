@@ -8,7 +8,6 @@
   + Docker
   + Git
   + Gitlab (CI/CD)
-  + Playwright
   + FastAPIs
 
 ## Contacto
