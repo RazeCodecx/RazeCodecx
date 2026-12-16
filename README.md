@@ -7,7 +7,6 @@
   + SQL
   + Docker
   + Git
-  + Gitlab (CI/CD)
   + FastAPIs
 
 ## Contacto
