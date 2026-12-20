@@ -7,7 +7,7 @@
   + SQL
   + Docker
   + Git
-  + postman
+  + Postman
 
 ## Contacto
 * linkedin: https://www.linkedin.com/in/renny-oliveros-4384b73b9/
